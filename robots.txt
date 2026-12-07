@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /area/
-Sitemap: https://lasienna.it/sitemap.xml
